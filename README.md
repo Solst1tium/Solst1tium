@@ -17,9 +17,9 @@
 
 Ingeniera en Computación e Informática y Desarrolladora Front-End con experiencia en Angular y Vue.js.
 
-Me especializo en el desarrollo de aplicaciones web, dashboards interactivos, componentes reutilizables y visualización de datos. También cuento con experiencia en plataformas LMS, desarrollo de contenidos tecnológicos y formación TI.
+Me especializo en el desarrollo de aplicaciones web, dashboards interactivos, visualización de datos y construcción de componentes reutilizables. He participado en el desarrollo de sistemas internos, reportería y soluciones orientadas a optimizar procesos y apoyar la toma de decisiones.
 
-Actualmente trabajo desarrollando sistemas internos y soluciones orientadas a mejorar procesos y apoyar la toma de decisiones mediante datos.
+Además, cuento con experiencia en plataformas LMS, creación de contenidos tecnológicos y formación TI, combinando habilidades técnicas con comunicación efectiva y aprendizaje continuo.
 <br/>
 
 <h2 align="center">🛠 Tecnologías</h2>
