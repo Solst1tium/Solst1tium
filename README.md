@@ -2,73 +2,87 @@
 <img src= "Gemini_Generated_Image_pnhsl5pnhsl5pnhs.png" />
 </p>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=1981F7&background=000000EC&width=435&lines=Probando+qu%C3%A9+poner+aqu%C3%AD+mas+adelante" alt="Typing SVG" /></a>
-
-<br/>
-
-<p align="center"> 
-Descripcion con IA para colocar en github
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1500&color=58A6FF&background=0D1117&center=true&vCenter=true&width=850&lines=Front-End+Developer+%7C+Angular+%26+Vue.js;Building+Dashboards+%26+Data+Visualization;TypeScript+%E2%80%A2+JavaScript+%E2%80%A2+SCSS;Creating+Solutions+with+Clean+Code"
+      alt="Typing SVG"
+    />
+  </a>
 </p>
 
 <br/>
 
-<h2 align="center"> 
+## 👋 Sobre mí
 
-Tech Stack
+Ingeniera en Computación e Informática y Desarrolladora Front-End con experiencia en Angular y Vue.js.
 
-</h2>
+Me especializo en el desarrollo de aplicaciones web, dashboards interactivos, componentes reutilizables y visualización de datos. También cuento con experiencia en plataformas LMS, desarrollo de contenidos tecnológicos y formación TI.
 
-<h3 align="center"> Front-End </h3>
+Actualmente trabajo desarrollando sistemas internos y soluciones orientadas a mejorar procesos y apoyar la toma de decisiones mediante datos.
+<br/>
 
-<p align="center"> 
-<img src="https://skillicons.dev/icons?i=html,css,js,vuejs,bootstrap,sass,angular,typescript" />
+<h2 align="center">🛠 Tecnologías</h2>
+
+<h3 align="center">Front-End</h3>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=angular,vuejs,typescript,js,html,css,sass,bootstrap" />
+</p>
+
+<h3 align="center">Bases de Datos</h3>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=postgresql,mysql,sqlite" />
+</p>
+
+<h3 align="center">Herramientas</h3>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,bitbucket,vscode,postman" />
 </p>
 
 
-<h3 align="center"> Databases </h3>
-<p align="center"> 
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,postgresql" />
-</p>
+## 🚀 Actualmente
 
-<h3 align="center"> Tools </h3>
-
-<p align="center"> 
-<img src="https://skillicons.dev/icons?i=git,bitbucket,github" />
-</p>
-
-```bash
-jocel@SolsTitium: tools --list
-tools 1
-tools 2
-tools 3
-
-jocel@SolsTitium: echo $PLATAFORMS
+- 💻 Desarrollando dashboards y reportes con Angular
+- 📊 Trabajando con SQL, Metabase y visualización de datos
+- 🌱 Aprendiendo nuevas funcionalidades de Angular y TypeScript
+- 🎓 Participando en iniciativas de formación tecnológica
 
 
-```
+## 💼 Experiencia Destacada
 
-<h2 align="center"> GitHub Metrics </h2>
-<p align="center"> 
+### OMS (Order Management System)
+Desarrollo y mantenimiento de módulos, dashboards y reportes utilizando Angular, TypeScript y APIs REST.
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Solst1tium" height="165"/>
+### Formación Tecnológica
+Creación de contenidos para programas de Talento Digital para Chile en tecnologías como Vue.js, Python, PostgreSQL y Desarrollo Front-End.
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Solst1tium&show_icons=true&bg_color=0d1117&title_color=75d41d&text_color=c9d1d9&icon_color=75d41d&border_color=75d41d&ring_color=75d41d" height="165"/>
+### Plataformas LMS
+Administración de recursos educativos y configuración de contenidos para plataformas Moodle.
 
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Solst1tium&layout=compact&bg_color=0d1117&title_color=75d41d&text_color=c9d1d9&border_color=75d41d" height="165"/>
+<h2 align="center">📊 GitHub Analytics</h2>
 
-</p>
+<table align="center">
+<tr>
+<td>
 
-<p align="center"> 
+<img src="https://github-readme-stats.vercel.app/api?username=Solst1tium&show_icons=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=F85149&border_color=58A6FF"/>
 
-<img src="https://streak-stats.demolab.com?user=Solst1tium&background=0D1117&border=75D41D&stroke=75D41D&ring=75D41D&fire=75D41D&currStreakLabel=75D41D&sideLabels=C9D1D9&currStreakNum=C9D1D9&dates=8B949E&sideNums=C9D1D9" height="165"/>
+</td>
+<td>
 
-</p>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Solst1tium&layout=compact&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_color=58A6FF"/>
+
+</td>
+</tr>
+</table>
+
 
 <h2 align="center"> Activity </h2>
 
-<p align="center"> 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Solst1tium&theme=chartreuse-dark&hide_border=true"/>
-
-
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Solst1tium&theme=react-dark&hide_border=true"/>
 </p>
