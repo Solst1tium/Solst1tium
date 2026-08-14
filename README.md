@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner-profile.jpg" alt="Banner Profesional Solst1tium" width="100%" />
+  <img src="bannerGitHub.jpg" alt="Banner Profesional Solst1tium" width="100%" />
 </p>
 
 <p align="center">
